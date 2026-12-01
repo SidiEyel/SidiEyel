@@ -4,7 +4,7 @@
 Software Engineer at **BEDEL SARL** · Nouakchott, Mauritania (GMT) · open to remote roles and freelance work
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-sidieyel.vercel.app-0f766e?style=flat-square)](https://sidieyel.vercel.app/en)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-sidieye-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sidieye)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-sidieye-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sidieyel)
 [![npm](https://img.shields.io/npm/v/%40sidieyel%2Fwysiwyg-editor?style=flat-square&label=%40sidieyel%2Fwysiwyg-editor)](https://www.npmjs.com/package/@sidieyel/wysiwyg-editor)
 
 ## Products I've shipped (all live)
